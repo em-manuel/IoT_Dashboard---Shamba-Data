@@ -1,0 +1,13 @@
+1. ESP32-Based Electronics Parts for the Class
+ 
+
+ESP32 Development Board – e.g. ESP32-WROOM-32 DevKit for Wi-Fi + BLE connectivity.
+Temperature Sensor – e.g. DS18B20 (digital) or DHT22 (temp + humidity).
+Soil Moisture Sensor – analog or capacitive soil moisture probe.
+Accelerometer Module – e.g. MPU-6050 (accelerometer + gyroscope, I²C interface).
+Breadboard + Jumper Wires – for easy wiring and prototyping.
+Power Supply – USB cable or 5V 2A wall adapter.
+Actuator Hardware for Controls – small relay module or transistor + bulbs/fan to simulate device control via MQTT.
+
+publish sensor readings (temperature, moisture, accelerometer data) 
+subscribe to commands for controlling the fan and bulb via MQTT.
