@@ -1,0 +1,8 @@
+File structure: 
+/dashboard/
+├── index.html
+└── libs/
+    ├── bootstrap.min.css (latest)
+    ├── bootstrap.min.js (latest)
+    ├── jquery.min.js (latest)
+    ├── mqtt.min.js (MQTT.js via CDN or download)
